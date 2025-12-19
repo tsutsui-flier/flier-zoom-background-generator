@@ -77,8 +77,8 @@ function onImageError(imageName) {
 
 // 画像の読み込み
 images.template_1.onload = onImageLoad;
-images.template_1.onerror = onImageError("template_1.png");
-images.template_1.src = "img/template_1.png";
+images.template_1.onerror = onImageError("template_christmas.png");
+images.template_1.src = "img/template_christmas.png";
 
 images.template_2.onload = onImageLoad;
 images.template_2.onerror = onImageError("template_2.png");
